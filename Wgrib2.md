@@ -14,5 +14,6 @@ sudo ln -s /home/hxh/Downloads/grib2/wgrib2/wgrib2 /usr/local/bin
 ```
 #Common commands
 **Extract data to:**
-**csv files:** > wgrib2 wind.grb -match ":WIND:10 m above ground:" -csv out_put_file
+**csv files:** 
+> wgrib2 wind.grb -match ":WIND:10 m above ground:" -csv out_put_file
  
